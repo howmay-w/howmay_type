@@ -19,6 +19,10 @@ video:
   src: "/projects/見招拆招/video_0.mp4"
 hoverVideo:
   src: "/projects/見招拆招/video_0.mp4"
+wordmark:
+  src: "/projects/見招拆招/wordmark.webp"
+  source: "direct"
+  ink: 0.138
 ---
 
 見招拆招。本月 [#whatzurtype](https://www.instagram.com/explore/search/keyword/?q=%23whatzurtype) 題目「2026 年度回顧」好困難哇，就跟 2026 本身一樣。
